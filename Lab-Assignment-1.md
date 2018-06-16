@@ -38,27 +38,27 @@ Selecting the course URL gives the following output<br>
 
 
 
-3.	Course Registration Website: URL is given for any interested students that want tor register in this course as Registration URL<br>
+3.	**Course Registration Website**: URL is given for any interested students that want tor register in this course as Registration URL<br>
  ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-1/Documentation/code%20pics/3-1.PNG)
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-1/Documentation/7.op-registration.PNG)
 Successfully registered shown as soon as registration is done<br>
  ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-1/Documentation/8.op-reg-2.PNG)
 
-4.	CSS <br>
-a)	Home<br>
+4.	**CSS** <br>
+a)	# Home<br>
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-1/Documentation/code%20pics/home.PNG)
  
 Here we used different .css files such as home, bootstrap-grid, bootstrap-grid-min and others<br>
 
-5.	Problems:<br>
-a)	Problem 1:<br>
+5.	**Problems**:<br>
+a)	# Problem 1:<br>
           If the students select none of the options ?<br>
          Then they will be getting the result that states “Please select all the options”<br>
      ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-1/Documentation/code%20pics/saop.PNG)
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-1/Documentation/2.select%20none.PNG)
       
 
-b)	Problem 2:<br>
+b)	# Problem 2:<br>
     What if we have many faculties that are available in a semester but we want to select a specific name of instructor?<br>
  
 Here we can see that as we search using pra we get the faculty associated with it as Praveen Rao<br>
