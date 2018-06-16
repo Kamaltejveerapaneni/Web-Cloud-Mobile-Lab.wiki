@@ -1,4 +1,4 @@
-Application:
+**Application:**
 1. 	We created a webpage titled as Course Registration with following features:<br><br>
       a) Select your level of education: Here every student is given an option to choose among bachelor’s or Masters<br>
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-1/Documentation/code%20pics/1.PNG)
