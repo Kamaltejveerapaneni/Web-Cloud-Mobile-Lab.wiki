@@ -1,1 +1,35 @@
-ggvl
+**WEB LAB 2**
+***
+1.Create an application which will display the desired videos based on the keywords entered by the user in the search tab (Hint: You tube API)
+***
+**Defining Problem:** The problem was to create an application that would search and display youtube videos using the youtube api.
+
+**End Outputs:** The designs are all responsive Search Youtube Bar:
+<br>
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/U-1.png) 
+<br>
+***
+
+<br><br><br>
+In order to observe an output,we have to give an input say Jabardasth for example:<br><br>
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/U-2.png)
+
+<br><br>Playing a video from output:<br><br>
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/U-3.png)
+
+<br><br>
+**Step by Step Explanation:**
+Step 1:
+Home.html:A search bar is set with a header for the title and applied bootstrap/css to make the website responsive. I displayed the video by using ng-repeat to run through a list of html code created with the angularjs.
+
+<br><br>
+Step 2:
+After that I set up the angular js app, and controller,created a basic erase function that clears the search bar after the search button was selected which gives the function to get the youtube videos, which started out getting the input given in the search bar. After the text is taken the function starts out by making sure that the search bar isn’t empty before running function to avoid useless searches.
+
+<br><br>
+Step 3:
+In the next step,i focused on initializing the handle variable in order to access the youtube api with the search string concatenated with the end of the API link in order to search for the videos.
+
+<br><br>
+Step 4:
+Passing the data obtained from the API with a error handler if there was an error accessing the API. If access was successful then I go through the length of data the was returned, if the video is not undefined then I would push the html code and the concatenated youtube link with the video id in order to display the video on the webpage.
