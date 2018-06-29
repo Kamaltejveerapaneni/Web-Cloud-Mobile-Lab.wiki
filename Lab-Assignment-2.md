@@ -35,3 +35,12 @@ In the next step,i focused on initializing the handle variable in order to acces
 **Step 4:**<br>
 Passing the data obtained from the API with a error handler if there was an error accessing the API. If access was successful then I go through the length of data the was returned, if the video is not undefined then I would push the html code and the concatenated youtube link with the video id in order to display the video on the webpage.
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/step%204.PNG)
+<br><br>
+
+***
+2.
+Steps:1. Define an empty board (3*3) [It can be any m*m, but minimum 3*3]<br>
+      2. Create 2 players [It can be any no of players but minimum 2]<br>
+      3. Create recursive method to fill the blocks until any of the players wins the game<br>
+
+
