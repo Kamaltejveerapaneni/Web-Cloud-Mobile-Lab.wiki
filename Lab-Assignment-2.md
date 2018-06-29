@@ -18,20 +18,20 @@ In order to observe an output,we have to give an input say Jabardasth for exampl
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/U-3.png)
 
 <br><br>
-**Step by Step Explanation:**
-Step 1:
+**Step by Step Explanation:**<br><br>
+**Step 1:**<br>
 Home.html:A search bar is set with a header for the title and applied bootstrap/css to make the website responsive. I displayed the video by using ng-repeat to run through a list of html code created with the angularjs.
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/step1-1.PNG)
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/step1-2.PNG)
 <br><br>
-Step 2:
+**Step 2:**<br>
 After that I set up the angular js app, and controller,created a basic erase function that clears the search bar after the search button was selected which gives the function to get the youtube videos, which started out getting the input given in the search bar. After the text is taken the function starts out by making sure that the search bar isn’t empty before running function to avoid useless searches.
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/step%202.PNG)
 <br><br>
-Step 3:
+**Step 3:**<br>
 In the next step,i focused on initializing the handle variable in order to access the youtube api with the search string concatenated with the end of the API link in order to search for the videos.
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/step3.PNG)
 <br><br>
-Step 4:
+**Step 4:**<br>
 Passing the data obtained from the API with a error handler if there was an error accessing the API. If access was successful then I go through the length of data the was returned, if the video is not undefined then I would push the html code and the concatenated youtube link with the video id in order to display the video on the webpage.
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/step%204.PNG)
