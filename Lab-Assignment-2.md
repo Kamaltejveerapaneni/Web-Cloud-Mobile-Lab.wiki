@@ -4,7 +4,7 @@
 ***
 **Defining Problem:** The problem was to create an application that would search and display youtube videos using the youtube api.
 
-**End Outputs:** The designs are all responsive Search Youtube Bar:
+**End Outputs:** The designs are all responsive Search Youtube Bar:<br>
 <br>
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/U-1.png) 
 <br>
