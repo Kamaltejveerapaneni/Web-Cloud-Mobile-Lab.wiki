@@ -1,5 +1,26 @@
 **WEB LAB 2**
+Professor : Yug Yung Lee<br>
+
+Team Id : 8<br>
+
+Team Member 1: Veerapaneni Kamal Tej <br>
+
+Team Member 1 Mail Id: kv7g9@mail.umkc.edu<br>
+
+Team Member 1 Class Id : 21<br>
+
+Team Member 1 Contribution: Developed the Youtube Api and made the search of the keyword specified in the search box and also in creating the api for twitter and getting the rest api for friends list and creation of json file with that data.
+
+Team Member 2 : Linga Sai Yuvesh Venketa Kotiala<br>
+
+Team Member 2 Mail Id: lkbqc@mail.umkc.edu<br>
+
+Team Member 2 Class Id : 10<br>
+
+Team Member 2 Contribution: Developed the program for tie tac toe and implemented data on the json file obtained by the twitter api and brought the output as tree which can be used for the Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing.
+
 ***
+
 1.Create an application which will display the desired videos based on the keywords entered by the user in the search tab (Hint: You tube API)
 ***
 **Defining Problem:** The problem was to create an application that would search and display youtube videos using the youtube api.
@@ -84,7 +105,34 @@ The output is obtained by increasing the girds and also the total number of winn
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/1-gird.png)
 
 
+***<br>
+**3.Get thetwitter friends list using twitter API (https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/overview) and visualize them through D3.JS<br>
 
- 
+**Defining Problem:** Defining Problem: The problem was to use the twitter api to get a list of friends from a user and display them using a D3.JS model. End Outputs: The designs are all responsive 
+
+**End Outputs:**
+I used nodejs’s twitter account and the branches are his friends. I only used one because you can go on forever making branches of friends, of friends, of friends: <br>
+
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/Part3-1.PNG)
+
+Here we Implement the Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing by using the D3 trees and other outputs.
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/Part3-2.PNG)
+
+**Step by Step Explanation:**<br> I will not post the css or the html for this section because the code was all from d3.js created by Rob Schmuecker found here “http://bl.ocks.org/robschmuecker/7880033”.
+<br>
+**Step 1:**<br> Along with the d3.js all I had to do was create a json file with nodejs and the twitter api.
+
+<br><br>
+
+**Step 2:**<br>Created the client variable for twitter using my keys, secret, token keys, and token secret to access the twitter API.
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/Part3-3.png)
+
+**Step 3:**<br>I used the key and list of friends to create a JSON file. I use JSON.stringify in order to create a string from my list and key in the JSON structure. Then I wrote that string to the treeData.json file. This treeData.json file was put into the d3.js to display the names as a tree.
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/Capture.PNG)
+
 
 
