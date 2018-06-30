@@ -20,9 +20,9 @@ Team Member 2 Class Id : 10<br>
 Team Member 2 Contribution: Developed the program for tie tac toe and implemented data on the json file obtained by the twitter api and brought the output as tree which can be used for the Drag and Drop, Zoomable, Panning, Collapsible Tree with auto-sizing.
 
 *** 
-<br>
+
 **YouTube Link:**
-<br>
+
 https://www.youtube.com/watch?v=UaTXvG4cXuc&feature=youtu.be
 
 ***
@@ -119,8 +119,9 @@ The output is obtained by increasing the girds and also the total number of winn
 
 ***
 <br>
-**3.Get thetwitter friends list using twitter API (https://developer.twitter.com/en/docs/accounts-and-users/follow-** **search-get-users/overview) and visualize them through D3.JS**
-<br>
+
+**3.Get thetwitter friends list using twitter API** (https://developer.twitter.com/en/docs/accounts-and-users/follow-** search-get-users/overview) and visualize them through D3.JS
+
 
 **Defining Problem:** Defining Problem: The problem was to use the twitter api to get a list of friends from a user and display them using a D3.JS model. End Outputs: The designs are all responsive 
 
