@@ -65,7 +65,9 @@ Passing the data obtained from the API with a error handler if there was an erro
 
 ***
 <br>
+
 **2.Develop a Tic-Tac-Toe game with Angular JS**
+
 <br>
 Steps:1. Define an empty board (3*3) [It can be any m*m, but minimum 3*3]<br>
       2. Create 2 players [It can be any no of players but minimum 2]<br>
@@ -88,7 +90,9 @@ In order to observe an output,such as draw or tie between both then we observe:<
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/Screenshot%20(21).png)
 
 <br><br>
+
 **Step by Step Explanation:**<br><br>
+
 **Step 1:**<br>
 We make the user free to select the Gird which he want to play in then, when the user enters select game the games is started 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/1-gird%20code.png)
@@ -129,7 +133,8 @@ Here we Implement the Drag and Drop, Zoomable, Panning, Collapsible Tree with au
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/Part3-2.PNG)
 
-**Step by Step Explanation:**<br> I will not post the css or the html for this section because the code was all from d3.js created by Rob Schmuecker found here “http://bl.ocks.org/robschmuecker/7880033”.
+**Step by Step Explanation:**
+<br> I will not post the css or the html for this section because the code was all from d3.js created by Rob Schmuecker found here “http://bl.ocks.org/robschmuecker/7880033”.
 <br>
 **Step 1:**<br> Along with the d3.js all I had to do was create a json file with nodejs and the twitter api.
 
