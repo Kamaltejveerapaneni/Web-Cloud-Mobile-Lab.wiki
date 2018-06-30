@@ -63,7 +63,8 @@ Passing the data obtained from the API with a error handler if there was an erro
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/step%204.PNG)
 <br><br>
 
-***<br>
+***
+<br>
 **2.Develop a Tic-Tac-Toe game with Angular JS**<br>
 Steps:1. Define an empty board (3*3) [It can be any m*m, but minimum 3*3]<br>
       2. Create 2 players [It can be any no of players but minimum 2]<br>
@@ -110,7 +111,8 @@ The output is obtained by increasing the girds and also the total number of winn
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Lab%20Assignment-2/Documentation/1-gird.png)
 
 
-***<br>
+***
+<br>
 **3.Get thetwitter friends list using twitter API (https://developer.twitter.com/en/docs/accounts-and-users/follow-search-get-users/overview) and visualize them through D3.JS<br>
 
 **Defining Problem:** Defining Problem: The problem was to use the twitter api to get a list of friends from a user and display them using a D3.JS model. End Outputs: The designs are all responsive 
