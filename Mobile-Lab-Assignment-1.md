@@ -66,7 +66,7 @@ Screen for Facebook password:
 ***
 
 2.<br>
-** Speech to Text Recognition: **
+Speech to Text Recognition: 
 
 **Defining Problem:**
 Main thing is to get audio input permission in android studio because it is used as input for speech: 
