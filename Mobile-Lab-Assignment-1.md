@@ -8,7 +8,6 @@ Team Member 1 Mail Id: kv7g9@mail.umkc.edu
 
 Team Member 1 Class Id : 21
 
-Team Member 1 Contribution: Developed the Facebook API and created the login page page and done with the tet to speech.
 
 ***
 
@@ -18,7 +17,6 @@ Team Member 2 Mail Id: lkbqc@mail.umkc.edu
 
 Team Member 2 Class Id : 10
 
-Team Member 2 Contribution: Developed the program for analysing the word given by the text to speech in a negative or positive way to make the output percentage and used the guardian api for news and displayed the latest new according to the search.
 ***
 YouTube Link:
 
