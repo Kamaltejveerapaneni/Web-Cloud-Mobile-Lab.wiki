@@ -25,19 +25,18 @@ YouTube Link:
 
 ***
 1.
-** Create an application which will display the login page which can be done by the **
-** desired login credentials or by facebook. **
+ Create an application which will display the login page which can be done by the desired login credentials or by facebook.
 
-** Defining Problem: **
+ Defining Problem: 
 Main thing is to get internet permission in android studio: 
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/internet%20permission.PNG)
 
-** Display Page: **
+ Display Page: 
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-20-09-33-217.jpeg)
 
-** Code to analysis: **
+ Code to analysis: 
  (i) Empty credentials
 (ii) invalid credentials
 
@@ -66,7 +65,7 @@ Screen for Facebook password:
 
 ***
 
-2.
+2.<br>
 ** Speech to Text Recognition: **
 
 **Defining Problem:**
