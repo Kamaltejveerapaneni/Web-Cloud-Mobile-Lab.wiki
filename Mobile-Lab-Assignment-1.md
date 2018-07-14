@@ -25,7 +25,8 @@ YouTube Link:
 
 ***
 1.
-__ Create an application which will display the login page which can be done by the desired login credentials or by facebook. __
+** Create an application which will display the login page which can be done by the **
+** desired login credentials or by facebook. **
 
 ** Defining Problem: **
 Main thing is to get internet permission in android studio: 
