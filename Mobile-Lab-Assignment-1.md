@@ -22,30 +22,30 @@ YouTube Link:
 
 
 ***
-1.
- Create an application which will display the login page which can be done by the desired login credentials or by facebook.
+**<br>1. Login Page:**
+ <br>Create an application which will display the login page which can be done by the desired login credentials or by facebook.
 
- Defining Problem: 
+ ### Defining Problem: 
 Main thing is to get internet permission in android studio: 
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/internet%20permission.PNG)
 
- Display Page: 
+### Display Page: <br><br>
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-20-09-33-217.jpeg)
 
- Code to analysis: 
- (i) Empty credentials
-(ii) invalid credentials
+###  Code to analysis:
+<br> (i) Empty credentials
+<br>(ii) invalid credentials
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/username%20and%20password.PNG)
 
- (i) Empty credentials
+<br> (i) Empty credentials<br>
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-20-10-52-927.jpeg)
 
 
-(ii) invalid credentials
+<br>(ii) invalid credentials<br>
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-20-18-38-527.jpeg)
 
@@ -53,25 +53,25 @@ API for facebook:
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/login%20code%20for%20python.PNG)
 
-Login from facebook:
+# Login from facebook:
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/from_FB.PNG)
 
-Screen for Facebook password:
+# Screen for Facebook password:
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-20-18-00-686.jpeg)
 
 ***
 
-2.<br>
-Speech to Text Recognition: 
 
-**Defining Problem:**
-Main thing is to get audio input permission in android studio because it is used as input for speech: 
+**<br>2. Speech to Text Recognition:**
+
+# <br>Defining Problem:
+<br>Main thing is to get audio input permission in android studio because it is used as input for speech: 
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/record%20permission.PNG)
 
-The final display of the text to speech:
+<br>The final display of the text to speech:
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-20-29-09-796.jpeg)
 
@@ -89,13 +89,12 @@ Speech which was given by user will be shown in the text box at the top of the p
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-21-35-01-247.jpeg)
 
 
-3.
-Sensitivity:
-•	Positivity
-•	Negativity
+3. **Sensitivity:**
+ <br> **. Positivity**
+ <br> **. Negativity**
 Now in order to know the sensitivity of the word that is either inputted as text or converted to text using speech to text converting method, we type the word and can observe the positivity and Negativity values associated with it.
 
-Code for checking sensitivity:
+## Code for checking sensitivity:
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/NEG%20or%20pos%20code.PNG)
 
@@ -107,7 +106,7 @@ The final output after analysis is given below:
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-20-28-59-277.jpeg)
 
-4.
+4. **News** 
 Get the latest news on a given topic using Guardian API:
 
 The final picture of the news search is given:
