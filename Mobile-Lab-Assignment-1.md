@@ -88,7 +88,7 @@ Here we check for device for text to speech:
 
 Speech which was given by user will be shown in the text box at the top of the page
 
-![](
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/MOBILE%20ASSIGNMENT%20LAB1/documentation/Screenshot_2018-07-13-21-35-01-247.jpeg)
 
 
 3.
