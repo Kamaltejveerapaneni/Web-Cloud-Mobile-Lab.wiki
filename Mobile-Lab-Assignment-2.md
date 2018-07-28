@@ -30,7 +30,8 @@ https://youtu.be/0u60zZ17Www
 <br>
 
 
-**Here in this Lab Assignment we are supposed to use a file storage as a storage of data  **
+
+**Here in this Lab Assignment we are supposed to use a file storage as a storage of data**
  
 <br>The file is stored in gallery on clicking the photo when take from Camera.
 
@@ -46,6 +47,8 @@ Code for saving the photo taken from the camera activity:
 The button for Taking the photo access which is given a "on-click" function which leads to "TakePhoto" function in the Java file:
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/from%20gallery%20page.jpeg)
+
+
 
 **The other service which we used was getting the saved photo which was taken earlier: **
 
