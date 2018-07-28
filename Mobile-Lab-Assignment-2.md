@@ -28,8 +28,10 @@ https://youtu.be/0u60zZ17Www
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/home%20page.jpeg)
 
-**<br>Here in this Lab Assignment we are supposed to use a file storage as a storage of data  **
- <br>The file is stored in gallery on clicking the photo when take from Camera.
+
+**Here in this Lab Assignment we are supposed to use a file storage as a storage of data  **
+ 
+<br>The file is stored in gallery on clicking the photo when take from Camera.
 
 Code For getting the Photo from camera:
 <br>
@@ -44,7 +46,8 @@ The button for Taking the photo access which is given a "on-click" function whic
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/from%20gallery%20page.jpeg)
 
-**<br>The other service which we used was getting the saved photo which was taken earlier: **
+**The other service which we used was getting the saved photo which was taken earlier: **
+
 <br>
 Code for getting the Photos from gallery:
 
@@ -54,7 +57,7 @@ Button for the access of photos from the gallery is given by the access of "oncl
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/from%20gallery%20page.jpeg)
 
-**<br> The next service which we used in this app is using a Machine Learning API ** 
+**The next service which we used in this app is using a Machine Learning API ** 
 
 <br> Here we see that the photos which are taken from camera or from the gallery are used by the machine learning API "https://azure.microsoft.com/en-us/try/cognitive-services/" where we can get the features like Pose, Smile, Glasses, Gender and estimated age.
 
