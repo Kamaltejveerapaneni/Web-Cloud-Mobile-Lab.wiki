@@ -3,14 +3,14 @@ Team Id : 8
 
 Team Member 1: Veerapaneni Kamal Tej 
 
-Team Member 1 Class Id : 21
+Class Id : 21
 
 
 ***
 
 Team Member 2 : Linga Sai Yuvesh Venketa Kotiala
 
-Team Member 2 Class Id : 10
+Class Id : 10
 
 ***
 YouTube Link:
