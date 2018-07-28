@@ -18,13 +18,15 @@ https://youtu.be/0u60zZ17Www
 
 
 ***
-Here in this app we used:<br>
-Machine Learning API: Face Detection API ("https://azure.microsoft.com/en-us/try/cognitive-services/")<br>
-Service: Gallery<br>
-Storage:Local Storage<br>
-Layout:Grid Layout<br>
+# Here in this app we used:<br>
+1.Machine Learning API: Face Detection API ("https://azure.microsoft.com/en-us/try/cognitive-services/")<br>
+2.Service: Gallery<br>
+3.Storage:Local Storage<br>
+4.Layout:Grid Layout<br>
 
-
+Challenges Faced:<br>
+1.What should be shown as output when an image is selected ?<br>
+2.What if we did not select a face i.e what happens if we select a room or an empty space ?<br>
 
 **Application-Home Screen:**
 Here you can see a detection button in the home page.How the application works is explained in the next steps.
@@ -37,7 +39,7 @@ When we select Detection button in the home page we will be redirected to the be
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/grid%20layout%20page.jpeg)
 
 <br>
-**Here in this Lab Assignment we use a Local File storage **<br>
+**Here in this Lab Assignment we use a Local File storage** 
  
 <br>The file is stored in gallery on clicking the photo when take from Camera.
 
