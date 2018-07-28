@@ -24,7 +24,7 @@ https://youtu.be/0u60zZ17Www
 3.Storage:Local Storage<br>
 4.Layout:Grid Layout<br>
 
-Challenges Faced:<br>
+# Challenges Faced:<br>
 1.What should be shown as output when an image is selected ?<br>
 2.What if we did not select a face i.e what happens if we select a room or an empty space ?<br>
 
