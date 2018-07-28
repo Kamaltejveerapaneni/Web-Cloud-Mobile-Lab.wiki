@@ -50,7 +50,7 @@ The button for Taking the photo access which is given a "on-click" function whic
 
 
 
-**The other service which we used was getting the saved photo which was taken earlier: **
+**The other service which we used was getting the saved photo which was taken earlier:**
 
 <br>
 Code for getting the Photos from gallery:
@@ -61,27 +61,71 @@ Button for the access of photos from the gallery is given by the access of "oncl
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/from%20gallery%20page.jpeg)
 
-**The next service which we used in this app is using a Machine Learning API ** 
+Selecting data from gallery:
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/select%20image.jpeg)
+
+**The next service which we used in this app is using a Machine Learning API** 
 
 <br> Here we see that the photos which are taken from camera or from the gallery are used by the machine learning API "https://azure.microsoft.com/en-us/try/cognitive-services/" where we can get the features like Pose, Smile, Glasses, Gender and estimated age.
 
-Here we created the API key and Endpoint API for the service : 
+**Here we created the API key and Endpoint API for the service :** 
 <br>
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/face%20recognition%20api%20key.PNG)
 
-The API key and Endpoint API for the service are saved in String.xml for future using the API credentials:
+**The API key and Endpoint API for the service are saved in String.xml for future using the API credentials:**
 <br>
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/api%20string%20code.PNG)
 
-The next thing which App does is fetching the connection with the server:
+**The next thing which App does is fetching the connection with the server:**
 <br>
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/1.PNG)
 
-The java async Task which is used to Update automatically with the App screen:
+**The java async Task which is used to Update automatically with the App screen:**
 <br>
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/api%20get%20data.PNG)
 
-The Put 
+**The Put data to asyn function:**
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/output%20display.PNG)
+
+**Getting Grid Layout:**
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/grid%20layout%20page.jpeg)
+
+**After we select Photo from gallery it displays as:**
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/detect%20the%20image.jpeg)
+
+we also defined a function for displaying the processing file: 
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/not%20a%20face%20detection.jpeg)
+
+Face detection and displaying the output : 
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/detection%20op.jpeg)
+
+Converting the data into emotions:
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/emotion.PNG)
+
+**We also designed the file to detect when there are no faces:**
+
+Code:
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/no%20face%20detected.PNG)
+
+input:
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/noa%20a%20face-1.jpeg)
+
+Output:
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/not%20a%20face-2.jpeg) 
+
+**At the end we displayed all in the form of logs in Timestamps :**
+
+![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/log%20page.jpeg)
 
 
  
