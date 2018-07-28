@@ -27,6 +27,7 @@ https://youtu.be/0u60zZ17Www
 **The Home screen Outcome of the App:**
 
 ![](https://github.com/Kamaltejveerapaneni/Web-Cloud-Mobile-Lab/blob/master/Mobile%20Lab%20Assignment%202/documentation/home%20page.jpeg)
+<br>
 
 
 **Here in this Lab Assignment we are supposed to use a file storage as a storage of data  **
