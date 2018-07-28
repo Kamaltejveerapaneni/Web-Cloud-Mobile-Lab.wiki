@@ -19,7 +19,7 @@ https://youtu.be/0u60zZ17Www
 
 ***
 Here in this app we used:<br>
-Machine Learning API: Face Recognition API<br>
+Machine Learning API: Face Detection API ("https://azure.microsoft.com/en-us/try/cognitive-services/")<br>
 Service: Gallery<br>
 Storage:Local Storage<br>
 Layout:Grid Layout<br>
